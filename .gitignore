@@ -1,0 +1,9 @@
+# Cursor / IDE
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (미사용 시에도 로컬 설치 방지)
+node_modules/
